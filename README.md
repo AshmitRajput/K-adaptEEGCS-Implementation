@@ -5,8 +5,8 @@
 > Can a computer read *imagined* movement from fewer EEG electrodes? This project implements the k-AdaptEEGCS idea and explores it as a step towards a brain-controlled wheelchair.
 
 **Minor project, B.Tech IT, IIIT Bhopal**
-By **Ashmit Rajput** and **Dhruv Gupta**, supervised by **Dr. Nikhil Kumar Singh**
-
+By **Ashmit Rajput**, supervised by **Dr. Nikhil Kumar Singh**
+Major Project (**Transfer Learning & Few shot fine tuning**) - https://github.com/AshmitRajput/Personalized-EEG-Motor-Imagery-Classification
 ## 📌 Introduction
 
 A **Brain-Computer Interface (BCI)** turns brain activity into commands for a device, without needing muscle movement. We record that activity with **EEG** (electroencephalography), using electrodes on the scalp. In **motor imagery**, a person only *imagines* a movement, and the model guesses which one.
