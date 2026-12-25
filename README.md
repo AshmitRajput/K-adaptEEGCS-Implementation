@@ -6,6 +6,7 @@
 
 **Minor project, B.Tech IT, IIIT Bhopal**
 By **Ashmit Rajput**, supervised by **Dr. Nikhil Kumar Singh**
+
 Major Project (**Transfer Learning & Few shot fine tuning**) - https://github.com/AshmitRajput/Personalized-EEG-Motor-Imagery-Classification
 ## 📌 Introduction
 
